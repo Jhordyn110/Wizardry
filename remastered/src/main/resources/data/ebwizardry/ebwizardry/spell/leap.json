@@ -1,0 +1,11 @@
+{
+  "cost": 10,
+  "tier": 0,
+  "chargeup": 0,
+  "cooldown": 20,
+  "element": "earth",
+  "utility": {
+    "horizontal_speed": 0.3,
+    "vertical_speed": 0.65
+  }
+}

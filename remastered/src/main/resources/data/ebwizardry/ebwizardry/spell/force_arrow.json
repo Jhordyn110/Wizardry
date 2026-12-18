@@ -1,0 +1,12 @@
+{
+  "cost": 15,
+  "cooldown": 20,
+  "chargeup": 0,
+  "element": "sorcery",
+  "tier": 1,
+  "range": 20,
+  "damage": 7,
+  "projectile": {
+    "lifetime": 20
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "cost": 10,
+  "cooldown": 10,
+  "chargeup": 0,
+  "element": "sorcery",
+  "tier": 0,
+  "range": 10,
+  "parameters": {
+    "block_lifetime": 900
+  }
+}

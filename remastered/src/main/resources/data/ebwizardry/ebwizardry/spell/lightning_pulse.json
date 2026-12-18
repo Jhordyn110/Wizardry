@@ -1,0 +1,12 @@
+{
+  "cost": 25,
+  "cooldown": 75,
+  "chargeup": 0,
+  "element": "lightning",
+  "tier": 2,
+  "damage": 8,
+  "utility": {
+    "effect_radius": 3,
+    "repulsion_velocity": 0.8
+  }
+}

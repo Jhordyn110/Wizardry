@@ -1,0 +1,14 @@
+{
+  "cost": 10,
+  "tier": 1,
+  "chargeup": 0,
+  "cooldown": 15,
+  "element": "fire",
+  "projectile": {
+    "lifetime": 16
+  },
+  "range": 20,
+  "damage": 5,
+  "burn_duration": 5,
+  "npc": false
+}

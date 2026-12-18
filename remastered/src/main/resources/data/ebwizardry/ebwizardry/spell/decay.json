@@ -1,0 +1,13 @@
+{
+  "cost": 50,
+  "cooldown": 200,
+  "chargeup": 10,
+  "element": "necromancy",
+  "tier": 2,
+  "range": 12,
+  "effect_duration": 400,
+  "parameters": {
+    "duration": 400,
+    "decay_patches_spawned": 5
+  }
+}

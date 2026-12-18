@@ -1,0 +1,14 @@
+{
+  "cost": 20,
+  "tier": 1,
+  "chargeup": 0,
+  "cooldown": 50,
+  "element": "healing",
+  "effects": [
+    {
+      "effect": "ebwizardry:oakflesh",
+      "ticks": 600,
+      "amplifier": 0
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "cost": 15,
+  "cooldown": 20,
+  "chargeup": 0,
+  "element": "earth",
+  "tier": 1,
+  "range": 10,
+  "parameters": {
+    "duration": 200
+  }
+}

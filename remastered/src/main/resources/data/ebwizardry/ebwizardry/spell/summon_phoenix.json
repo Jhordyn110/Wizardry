@@ -1,0 +1,10 @@
+{
+  "cost": 150,
+  "cooldown": 400,
+  "chargeup": 20,
+  "element": "fire",
+  "tier": 3,
+  "minion_lifetime": 600,
+  "minion_count": 1,
+  "summon_radius": 2
+}

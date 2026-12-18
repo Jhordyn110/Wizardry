@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ebwizardry:item/spell_book",
+    "layer1": "ebwizardry:item/spell_book_overlay_lightning"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "types": {
+    "zombie_minion": {
+      "original": "EntityZombieMinion",
+      "egg": false
+    },
+    "husk_minion": {
+      "original": "EntityHuskMinion",
+      "egg": false
+    },
+    "skeleton_minion": {
+      "original": "EntitySkeletonMinion",
+      "egg": false
+    },
+    "stray_minion": {
+      "original": "EntityStrayMinion",
+      "egg": false
+    },
+    "spider_minion": {
+      "original": "EntitySpiderMinion",
+      "egg": false
+    },
+    "blaze_minion": {
+      "original": "EntityBlazeMinion",
+      "egg": false
+    },
+    "wither_skeleton_minion": {
+      "original": "EntityWitherSkeletonMinion",
+      "egg": false
+    },
+    "silverfish_minion": {
+      "original": "EntitySilverfishMinion",
+      "egg": false
+    },
+    "vex_minion": {
+      "original": "EntityVexMinion",
+      "egg": false
+    },
+    "ice_wraith": {
+      "original": "EntityIceWraith",
+      "egg": true
+    },
+    "lightning_wraith": {
+      "original": "EntityLightningWraith",
+      "egg": true
+    },
+    "spirit_wolf": {
+      "original": "EntitySpiritWolf",
+      "egg": true
+    },
+    "spirit_horse": {
+      "original": "EntitySpiritHorse",
+      "egg": true
+    },
+    "phoenix": {
+      "original": "EntityPhoenix",
+      "egg": true
+    },
+    "ice_giant": {
+      "original": "EntityIceGiant",
+      "egg": true
+    },
+    "spectral_golem": {
+      "original": "EntitySpectralGolem",
+      "egg": true
+    },
+    "magic_slime": {
+      "original": "EntityMagicSlime",
+      "egg": false
+    },
+    "decoy": {
+      "original": "EntityDecoy",
+      "egg": false
+    },
+    "shadow_wraith": {
+      "original": "EntityShadowWraith",
+      "egg": true
+    },
+    "storm_elemental": {
+      "original": "EntityStormElemental",
+      "egg": true
+    },
+    "wizard": {
+      "original": "EntityWizard",
+      "egg": true
+    },
+    "evil_wizard": {
+      "original": "EntityEvilWizard",
+      "egg": true
+    },
+    "remnant": {
+      "original": "EntityRemnant",
+      "egg": true
+    }
+  },
+  "hashes": {
+    "entity/spirit_horse.png": "6ac241c2c1a2bb7945a0254c6c1ba87d1015cc082a7e47d7880fdf41c38a139e",
+    "entity/spirit_wolf.png": "f63a50ef3b9d3c1a87057b8082614a4250ec2ead37113e4b21fc61faf66c2732",
+    "entity/remnant.png": "2f5ba2cae33d4b0318050cef30fa04370cf4dee14e6a67f86f59a138bc004e89",
+    "entity/spectral_golem.png": "e51a447ff3ded0d0801d668f67151fc5dcc8a73d524f48a2c6785084add49a33",
+    "items/charm_minion_variants.png": "be27d37e89b4ecf26c6b8ddf1ba813aa12bf70958769d021427e6ae0f996c7f0",
+    "items/spectral_dust_earth.png": "083a6e6f7fafa5e6166717991414e98e92f4a073f2bbf3a5fcf056fb4a6f97af",
+    "items/spectral_dust_fire.png": "391623777cce7e4d86806248a0529b92031bb061f0a65adf4c661d648f0ff807",
+    "items/spectral_dust_healing.png": "e02ce64d3fc9668ff99a0cf85c07febcde125cd9eef2dd1256dc150da9ef837a",
+    "items/spectral_dust_ice.png": "391ccceb2352bfc33addb2f37497cb9fa901fb18abcf548fe38e1004b4016629",
+    "items/spectral_dust_lightning.png": "e14954144676283b776ead5d72be8afa3c7b48f87fe90108ac32ed8ef572ef17",
+    "items/spectral_dust_necromancy.png": "f9d95c78e793a79c03f5239861a8a32a00a4ca50eda9519004be38f8f0057dab",
+    "items/spectral_dust_sorcery.png": "fc60f61b740d43add5f07de982758fbd9d5a3b2d56af084d9da8eec0214bb2b2"
+  }
+}

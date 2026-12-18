@@ -1,0 +1,16 @@
+{
+  "cost": 10,
+  "tier": 1,
+  "chargeup": 0,
+  "cooldown": 10,
+  "element": "ice",
+  "projectile": {
+    "lifetime": 120,
+    "gravity": true,
+    "impact": "ebwizardry:frost",
+    "strength": 0
+  },
+  "range": 15,
+  "damage": 6,
+  "effect_duration": 200
+}

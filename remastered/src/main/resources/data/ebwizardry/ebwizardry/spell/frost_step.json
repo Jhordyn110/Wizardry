@@ -1,0 +1,11 @@
+{
+  "cost": 50,
+  "cooldown": 250,
+  "chargeup": 0,
+  "element": "ice",
+  "tier": 2,
+  "parameters": {
+    "frost_step_duration": 600,
+    "frost_step_strength": 0
+  }
+}

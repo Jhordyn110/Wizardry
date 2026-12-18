@@ -1,0 +1,19 @@
+{
+  "cost": 75,
+  "tier": 3,
+  "chargeup": 20,
+  "cooldown": 300,
+  "effects": [
+    {
+      "effect": "minecraft:absorption",
+      "ticks": 1200,
+      "amplifier": 1
+    },
+    {
+      "effect": "minecraft:regeneration",
+      "ticks": 300,
+      "amplifier": 1
+    }
+  ],
+  "element": "healing"
+}

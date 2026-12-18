@@ -1,0 +1,18 @@
+{
+  "cost": 20,
+  "tier": 2,
+  "chargeup": 0,
+  "cooldown": 20,
+  "element": "sorcery",
+  "projectile": {
+    "lifetime": 120,
+    "gravity": true,
+    "burst": {
+      "kind": "force",
+      "radius": 4,
+      "damage": 4
+    }
+  },
+  "range": 10,
+  "damage": 4
+}

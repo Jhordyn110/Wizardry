@@ -1,0 +1,16 @@
+{
+  "cost": 100,
+  "cooldown": 300,
+  "chargeup": 25,
+  "element": "lightning",
+  "tier": 3,
+  "range": 40,
+  "effect_duration": 600,
+  "damage": 10,
+  "utility": {
+    "effect_radius": 10,
+    "secondary_max_targets": 8,
+    "attack_interval": 40,
+    "splash_damage": 6
+  }
+}

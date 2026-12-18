@@ -1,0 +1,19 @@
+{
+  "cost": 20,
+  "tier": 1,
+  "chargeup": 0,
+  "cooldown": 40,
+  "effects": [
+    {
+      "effect": "minecraft:speed",
+      "ticks": 600,
+      "amplifier": 1
+    },
+    {
+      "effect": "minecraft:jump_boost",
+      "ticks": 600,
+      "amplifier": 1
+    }
+  ],
+  "element": "sorcery"
+}

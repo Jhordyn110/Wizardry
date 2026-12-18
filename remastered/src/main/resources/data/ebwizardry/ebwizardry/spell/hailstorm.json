@@ -1,0 +1,12 @@
+{
+  "cost": 75,
+  "cooldown": 300,
+  "chargeup": 20,
+  "element": "ice",
+  "tier": 3,
+  "range": 20,
+  "parameters": {
+    "duration": 120,
+    "effect_radius": 2
+  }
+}

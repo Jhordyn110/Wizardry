@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "ebwizardry:item/wand_advanced_earth"
+  }
+}

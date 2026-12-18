@@ -1,0 +1,14 @@
+{
+  "cost": 65,
+  "cooldown": 150,
+  "chargeup": 20,
+  "element": "sorcery",
+  "tier": 3,
+  "utility": {
+    "effect_radius": 5
+  },
+  "damage": 8,
+  "parameters": {
+    "max_repulsion_velocity": 3
+  }
+}

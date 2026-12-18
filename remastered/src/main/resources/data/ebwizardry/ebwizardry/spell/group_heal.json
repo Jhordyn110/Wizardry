@@ -1,0 +1,11 @@
+{
+  "cost": 35,
+  "tier": 2,
+  "chargeup": 10,
+  "cooldown": 150,
+  "element": "healing",
+  "health": 6,
+  "utility": {
+    "effect_radius": 5
+  }
+}

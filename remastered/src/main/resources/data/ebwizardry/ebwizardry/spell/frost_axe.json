@@ -1,0 +1,11 @@
+{
+  "cost": 45,
+  "cooldown": 50,
+  "chargeup": 10,
+  "element": "ice",
+  "tier": 2,
+  "damage": 8,
+  "parameters": {
+    "item_lifetime": 1200
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "cost": 80,
+  "cooldown": 250,
+  "chargeup": 20,
+  "element": "fire",
+  "tier": 3,
+  "burn_duration": 15,
+  "parameters": {
+    "effect_radius": 6
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "cost": 20,
+  "cooldown": 50,
+  "chargeup": 0,
+  "element": "lightning",
+  "tier": 1,
+  "damage": 8,
+  "utility": {
+    "charge_speed": 2.0,
+    "duration": 10,
+    "knockback_strength": 1.0
+  }
+}

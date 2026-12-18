@@ -1,0 +1,12 @@
+{
+  "cost": 10,
+  "cooldown": 50,
+  "chargeup": 0,
+  "element": "sorcery",
+  "tier": 2,
+  "range": 12,
+  "damage": 5,
+  "parameters": {
+    "air_depletion": 70
+  }
+}

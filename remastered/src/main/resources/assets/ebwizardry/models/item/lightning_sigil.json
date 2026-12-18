@@ -1,0 +1,31 @@
+{
+  "textures": {
+    "particle": "ebwizardry:item/lightning_sigil",
+    "0": "ebwizardry:item/lightning_sigil"
+  },
+  "elements": [
+    {
+      "from": [
+        -8,
+        8,
+        -8
+      ],
+      "to": [
+        24,
+        8,
+        24
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ]
+}

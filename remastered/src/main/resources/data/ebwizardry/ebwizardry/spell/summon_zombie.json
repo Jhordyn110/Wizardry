@@ -1,0 +1,10 @@
+{
+  "cost": 10,
+  "cooldown": 40,
+  "chargeup": 0,
+  "element": "necromancy",
+  "tier": 0,
+  "minion_lifetime": 600,
+  "minion_count": 1,
+  "summon_radius": 2
+}

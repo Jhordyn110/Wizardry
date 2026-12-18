@@ -1,0 +1,15 @@
+{
+  "cost": 30,
+  "cooldown": 75,
+  "chargeup": 0,
+  "element": "ice",
+  "tier": 2,
+  "range": 20,
+  "damage": 5,
+  "effect_duration": 100,
+  "effect_strength": 0,
+  "parameters": {
+    "effect_radius": 2.5,
+    "ice_spike_count": 18
+  }
+}

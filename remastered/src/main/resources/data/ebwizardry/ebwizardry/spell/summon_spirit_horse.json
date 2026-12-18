@@ -1,0 +1,8 @@
+{
+  "cost": 50,
+  "cooldown": 150,
+  "chargeup": 10,
+  "element": "earth",
+  "tier": 2,
+  "summon_radius": 2
+}

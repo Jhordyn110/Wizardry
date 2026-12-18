@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:entity",
+  "pools": [{
+    "rolls": 1,
+    "entries": [{
+      "type": "minecraft:item",
+      "name": "ebwizardry:spectral_dust_fire",
+      "modifier": [
+        {"type":"ebwizardry:spectral_dust"},
+        {"type":"minecraft:set_count","count":{"type":"minecraft:uniform","min":0,"max":1}}
+      ]
+    }]
+  }]
+}

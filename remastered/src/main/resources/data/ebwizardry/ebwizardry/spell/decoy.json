@@ -1,0 +1,11 @@
+{
+  "cost": 40,
+  "cooldown": 200,
+  "chargeup": 10,
+  "element": "sorcery",
+  "tier": 2,
+  "parameters": {
+    "decoy_lifetime": 600,
+    "mob_trick_chance": 0.5
+  }
+}

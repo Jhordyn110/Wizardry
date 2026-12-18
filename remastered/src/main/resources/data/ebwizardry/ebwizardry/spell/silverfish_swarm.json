@@ -1,0 +1,10 @@
+{
+  "cost": 80,
+  "cooldown": 300,
+  "chargeup": 20,
+  "element": "earth",
+  "tier": 3,
+  "minion_lifetime": 600,
+  "minion_count": 20,
+  "summon_radius": 3
+}

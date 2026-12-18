@@ -1,0 +1,8 @@
+{
+  "cost": 30,
+  "cooldown": 100,
+  "chargeup": 15,
+  "element": "lightning",
+  "tier": 2,
+  "thunderstorm_chance": 0.2
+}

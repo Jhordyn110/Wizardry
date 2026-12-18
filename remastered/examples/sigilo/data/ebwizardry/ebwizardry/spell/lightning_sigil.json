@@ -1,0 +1,15 @@
+{
+  "cost": 10,
+  "cooldown": 20,
+  "chargeup": 0,
+  "element": "lightning",
+  "tier": 1,
+  "range": 10,
+  "damage": 6,
+  "utility": {
+    "effect_radius": 1,
+    "secondary_range": 1,
+    "secondary_max_targets": 2,
+    "splash_damage": 4
+  }
+}

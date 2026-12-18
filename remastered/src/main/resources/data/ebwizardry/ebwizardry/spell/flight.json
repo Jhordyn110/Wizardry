@@ -1,0 +1,11 @@
+{
+  "cost": 10,
+  "cooldown": 0,
+  "chargeup": 0,
+  "element": "earth",
+  "tier": 3,
+  "parameters": {
+    "speed": 0.5,
+    "acceleration": 0.05
+  }
+}

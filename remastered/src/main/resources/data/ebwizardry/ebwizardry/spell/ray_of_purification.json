@@ -1,0 +1,11 @@
+{
+  "cost": 10,
+  "cooldown": 40,
+  "chargeup": 10,
+  "element": "healing",
+  "tier": 2,
+  "range": 10,
+  "damage": 2,
+  "effect_duration": 60,
+  "undead_damage_multiplier": 2
+}

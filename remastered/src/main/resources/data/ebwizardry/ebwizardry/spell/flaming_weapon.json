@@ -1,0 +1,8 @@
+{
+  "cost": 35,
+  "cooldown": 70,
+  "chargeup": 0,
+  "element": "fire",
+  "tier": 2,
+  "effect_duration": 900
+}

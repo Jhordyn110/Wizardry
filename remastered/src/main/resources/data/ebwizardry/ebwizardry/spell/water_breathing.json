@@ -1,0 +1,14 @@
+{
+  "cost": 30,
+  "tier": 2,
+  "chargeup": 15,
+  "cooldown": 250,
+  "effects": [
+    {
+      "effect": "minecraft:water_breathing",
+      "ticks": 1200,
+      "amplifier": 0
+    }
+  ],
+  "element": "earth"
+}

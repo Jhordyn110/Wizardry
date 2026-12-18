@@ -1,0 +1,11 @@
+{
+  "cost": 40,
+  "cooldown": 200,
+  "chargeup": 10,
+  "element": "sorcery",
+  "tier": 2,
+  "parameters": {
+    "mirage_duration": 400,
+    "mirage_strength": 0
+  }
+}

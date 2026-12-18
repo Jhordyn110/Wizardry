@@ -1,0 +1,11 @@
+{
+  "cost": 30,
+  "cooldown": 50,
+  "chargeup": 0,
+  "element": "fire",
+  "tier": 2,
+  "range": 10,
+  "parameters": {
+    "blast_radius": 2
+  }
+}

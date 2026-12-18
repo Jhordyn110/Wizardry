@@ -1,0 +1,12 @@
+{
+  "cost": 30,
+  "cooldown": 70,
+  "chargeup": 0,
+  "element": "earth",
+  "tier": 2,
+  "range": 12,
+  "parameters": {
+    "effect_radius": 1.23,
+    "duration": 400
+  }
+}

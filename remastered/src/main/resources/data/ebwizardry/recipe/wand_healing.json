@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  z",
+    " y ",
+    "x  "
+  ],
+  "key": {
+    "z": "ebwizardry:healing_crystal",
+    "y": "minecraft:stick",
+    "x": "minecraft:gold_nugget"
+  },
+  "result": {
+    "id": "ebwizardry:novice_healing_wand"
+  }
+}

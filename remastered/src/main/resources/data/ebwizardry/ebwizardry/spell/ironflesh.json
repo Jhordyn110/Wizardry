@@ -1,0 +1,14 @@
+{
+  "cost": 30,
+  "tier": 2,
+  "chargeup": 15,
+  "cooldown": 100,
+  "element": "healing",
+  "effects": [
+    {
+      "effect": "ebwizardry:ironflesh",
+      "ticks": 600,
+      "amplifier": 0
+    }
+  ]
+}

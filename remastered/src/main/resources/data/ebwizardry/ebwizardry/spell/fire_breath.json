@@ -1,0 +1,10 @@
+{
+  "cost": 15,
+  "cooldown": 70,
+  "chargeup": 15,
+  "element": "fire",
+  "tier": 3,
+  "range": 10,
+  "damage": 6,
+  "burn_duration": 10
+}

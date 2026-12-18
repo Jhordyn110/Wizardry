@@ -1,0 +1,11 @@
+{
+  "cost": 10,
+  "cooldown": 20,
+  "chargeup": 0,
+  "element": "necromancy",
+  "tier": 1,
+  "range": 10,
+  "damage": 1,
+  "effect_duration": 200,
+  "effect_strength": 1
+}

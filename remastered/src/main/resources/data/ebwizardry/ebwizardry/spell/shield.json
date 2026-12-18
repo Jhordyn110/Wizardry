@@ -1,0 +1,8 @@
+{
+  "cost": 5,
+  "cooldown": 0,
+  "chargeup": 0,
+  "element": "healing",
+  "tier": 1,
+  "effect_strength": 0
+}

@@ -1,0 +1,10 @@
+{
+  "cost": 30,
+  "cooldown": 40,
+  "chargeup": 0,
+  "element": "fire",
+  "tier": 1,
+  "parameters": {
+    "items_smelted": 5
+  }
+}

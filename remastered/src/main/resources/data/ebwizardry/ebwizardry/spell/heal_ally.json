@@ -1,0 +1,9 @@
+{
+  "cost": 10,
+  "tier": 1,
+  "chargeup": 0,
+  "cooldown": 20,
+  "element": "healing",
+  "range": 10,
+  "health": 5
+}

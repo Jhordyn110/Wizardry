@@ -1,0 +1,11 @@
+{
+  "cost": 35,
+  "cooldown": 40,
+  "chargeup": 0,
+  "element": "sorcery",
+  "tier": 2,
+  "range": 8,
+  "parameters": {
+    "wall_thickness": 1
+  }
+}

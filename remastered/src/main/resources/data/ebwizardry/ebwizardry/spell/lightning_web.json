@@ -1,0 +1,17 @@
+{
+  "cost": 15,
+  "cooldown": 70,
+  "chargeup": 15,
+  "element": "lightning",
+  "tier": 3,
+  "damage": 5,
+  "range": 10,
+  "chain": {
+    "secondary_damage": 4,
+    "tertiary_damage": 3,
+    "secondary_range": 5,
+    "tertiary_range": 5,
+    "secondary_max_targets": 5,
+    "tertiary_max_targets": 2
+  }
+}

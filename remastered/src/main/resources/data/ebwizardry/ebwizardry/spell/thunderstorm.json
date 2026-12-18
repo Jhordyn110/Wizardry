@@ -1,0 +1,19 @@
+{
+  "cost": 100,
+  "cooldown": 250,
+  "chargeup": 20,
+  "element": "lightning",
+  "tier": 3,
+  "utility": {
+    "effect_radius": 10
+  },
+  "lightning_bolts": 10,
+  "chain": {
+    "secondary_range": 10,
+    "secondary_max_targets": 12,
+    "secondary_damage": 10,
+    "tertiary_range": 10,
+    "tertiary_max_targets": 3,
+    "tertiary_damage": 8
+  }
+}

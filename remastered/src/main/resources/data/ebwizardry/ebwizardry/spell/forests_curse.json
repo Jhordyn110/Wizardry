@@ -1,0 +1,13 @@
+{
+  "cost": 75,
+  "cooldown": 200,
+  "chargeup": 15,
+  "element": "earth",
+  "tier": 3,
+  "utility": {
+    "effect_radius": 5
+  },
+  "damage": 4,
+  "effect_duration": 140,
+  "effect_strength": 2
+}

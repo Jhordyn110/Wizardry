@@ -1,0 +1,19 @@
+{
+  "cost": 10,
+  "tier": 0,
+  "chargeup": 0,
+  "cooldown": 20,
+  "element": "fire",
+  "projectile": {
+    "lifetime": 120,
+    "gravity": true,
+    "burst": {
+      "kind": "smoke",
+      "radius": 3,
+      "duration": 120
+    }
+  },
+  "range": 10,
+  "damage": 0,
+  "effect_duration": 120
+}

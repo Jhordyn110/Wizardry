@@ -1,0 +1,13 @@
+{
+  "cost": 40,
+  "cooldown": 250,
+  "chargeup": 0,
+  "element": "ice",
+  "tier": 2,
+  "effect_duration": 100,
+  "effect_strength": 0,
+  "parameters": {
+    "ice_shroud_duration": 600,
+    "ice_shroud_strength": 0
+  }
+}

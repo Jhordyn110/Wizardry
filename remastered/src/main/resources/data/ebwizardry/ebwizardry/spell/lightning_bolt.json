@@ -1,0 +1,9 @@
+{
+  "cost": 40,
+  "cooldown": 80,
+  "chargeup": 10,
+  "element": "lightning",
+  "tier": 2,
+  "range": 40,
+  "damage": 5
+}

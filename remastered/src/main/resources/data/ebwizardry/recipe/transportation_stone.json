@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " x ",
+    "xyx",
+    " x "
+  ],
+  "key": {
+    "x": "minecraft:stone",
+    "y": "#ebwizardry:crystals"
+  },
+  "result": {
+    "id": "ebwizardry:transportation_stone",
+    "count": 2
+  }
+}

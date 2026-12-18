@@ -1,0 +1,14 @@
+{
+  "cost": 20,
+  "tier": 1,
+  "chargeup": 0,
+  "cooldown": 40,
+  "effects": [
+    {
+      "effect": "minecraft:night_vision",
+      "ticks": 900,
+      "amplifier": 0
+    }
+  ],
+  "element": "earth"
+}

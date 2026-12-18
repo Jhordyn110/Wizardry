@@ -1,0 +1,14 @@
+{
+  "cost": 35,
+  "tier": 2,
+  "chargeup": 15,
+  "cooldown": 200,
+  "effects": [
+    {
+      "effect": "minecraft:invisibility",
+      "ticks": 600,
+      "amplifier": 0
+    }
+  ],
+  "element": "sorcery"
+}

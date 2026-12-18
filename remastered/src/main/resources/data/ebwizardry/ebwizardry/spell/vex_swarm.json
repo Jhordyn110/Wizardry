@@ -1,0 +1,10 @@
+{
+  "cost": 50,
+  "cooldown": 200,
+  "chargeup": 10,
+  "element": "sorcery",
+  "tier": 2,
+  "minion_lifetime": 600,
+  "minion_count": 5,
+  "summon_radius": 3
+}

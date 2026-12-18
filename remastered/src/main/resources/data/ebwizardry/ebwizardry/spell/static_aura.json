@@ -1,0 +1,15 @@
+{
+  "cost": 40,
+  "cooldown": 250,
+  "chargeup": 0,
+  "element": "lightning",
+  "tier": 2,
+  "damage": 4,
+  "effects": [
+    {
+      "effect": "ebwizardry:static_aura",
+      "ticks": 600,
+      "amplifier": 0
+    }
+  ]
+}

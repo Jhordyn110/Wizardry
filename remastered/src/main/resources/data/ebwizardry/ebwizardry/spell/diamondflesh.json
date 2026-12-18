@@ -1,0 +1,14 @@
+{
+  "cost": 100,
+  "tier": 3,
+  "chargeup": 25,
+  "cooldown": 300,
+  "element": "healing",
+  "effects": [
+    {
+      "effect": "ebwizardry:diamondflesh",
+      "ticks": 600,
+      "amplifier": 0
+    }
+  ]
+}

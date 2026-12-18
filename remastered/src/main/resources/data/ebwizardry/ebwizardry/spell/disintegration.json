@@ -1,0 +1,14 @@
+{
+  "cost": 35,
+  "cooldown": 40,
+  "chargeup": 0,
+  "element": "fire",
+  "tier": 2,
+  "range": 10,
+  "damage": 8,
+  "burn_duration": 10,
+  "parameters": {
+    "ember_lifetime": 300,
+    "ember_count": 12
+  }
+}

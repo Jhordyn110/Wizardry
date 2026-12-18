@@ -1,0 +1,10 @@
+{
+  "cost": 40,
+  "cooldown": 60,
+  "chargeup": 5,
+  "element": "sorcery",
+  "tier": 2,
+  "range": 10,
+  "effect_duration": 400,
+  "effect_strength": 2
+}

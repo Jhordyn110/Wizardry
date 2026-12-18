@@ -1,0 +1,335 @@
+{
+  "spell.heal": {
+    "sounds": [
+      "ebwizardry:heal"
+    ]
+  },
+  "spell.magic_missile": {
+    "sounds": [
+      "ebwizardry:magic"
+    ]
+  },
+  "spell.frost_ray.start": {
+    "sounds": [
+      "ebwizardry:frost_start"
+    ]
+  },
+  "spell.buff": {
+    "sounds": [
+      "ebwizardry:buff"
+    ]
+  },
+  "spell.buff_large": {
+    "sounds": [
+      "ebwizardry:buff_large"
+    ]
+  },
+  "spell.ice": {
+    "sounds": [
+      "ebwizardry:ice"
+    ]
+  },
+  "spell.ice_charge": {
+    "sounds": [
+      "ebwizardry:whoosh1",
+      "ebwizardry:whoosh2"
+    ]
+  },
+  "spell.flame_ray.start": {
+    "sounds": [
+      "ebwizardry:flames_start"
+    ]
+  },
+  "spell.flame_ray.end": {
+    "sounds": [
+      "ebwizardry:flames_end"
+    ]
+  },
+  "spell.lightning_ray.start": {
+    "sounds": [
+      "ebwizardry:lightning_ray_start"
+    ]
+  },
+  "spell.lightning_ray.end": {
+    "sounds": [
+      "ebwizardry:lightning_ray_end"
+    ]
+  },
+  "spell.life_drain.start": {
+    "sounds": [
+      "ebwizardry:dark_aura_start"
+    ]
+  },
+  "spell.life_drain.end": {
+    "sounds": [
+      "ebwizardry:dark_aura_end"
+    ]
+  },
+  "spell.ray_of_purification.start": {
+    "sounds": [
+      "ebwizardry:beam_start"
+    ]
+  },
+  "spell.ray_of_purification.end": {
+    "sounds": [
+      "ebwizardry:beam_end"
+    ]
+  },
+  "spell.frost_ray.end": {
+    "sounds": [
+      "ebwizardry:frost_end"
+    ]
+  },
+  "spell.chain_lightning": {
+    "sounds": [
+      "ebwizardry:arc1",
+      "ebwizardry:arc2",
+      "ebwizardry:arc3"
+    ]
+  },
+  "spell.lightning_pulse.spark": {
+    "sounds": [
+      "ebwizardry:lightning_ray_start"
+    ]
+  },
+  "spell.lightning_pulse.explosion": {
+    "sounds": [
+      "ebwizardry:shockwave"
+    ]
+  },
+  "spell.lightning_web.start": {
+    "sounds": [
+      "ebwizardry:lightning_ray_start"
+    ]
+  },
+  "spell.lightning_web.end": {
+    "sounds": [
+      "ebwizardry:lightning_ray_end"
+    ]
+  },
+  "spell.arc": {
+    "sounds": [
+      "ebwizardry:arc1",
+      "ebwizardry:arc2",
+      "ebwizardry:arc3"
+    ]
+  },
+  "spell.blinding_flash": {
+    "sounds": [
+      "ebwizardry:flash"
+    ]
+  },
+  "spell.charge": {
+    "sounds": [
+      "ebwizardry:shockwave"
+    ]
+  },
+  "spell.paralysis": {
+    "sounds": [
+      "ebwizardry:shockwave"
+    ]
+  },
+  "spell.homing_spark": {
+    "sounds": [
+      "ebwizardry:conjure"
+    ]
+  },
+  "spell.lightning_disc": {
+    "sounds": [
+      "ebwizardry:lightning_ray_start"
+    ]
+  },
+  "entity.homing_spark.hit": {
+    "sounds": [
+      "ebwizardry:arc1",
+      "ebwizardry:arc2",
+      "ebwizardry:arc3"
+    ]
+  },
+  "entity.lightning_disc.hit": {
+    "sounds": [
+      "ebwizardry:arc1",
+      "ebwizardry:arc2",
+      "ebwizardry:arc3"
+    ]
+  },
+  "spell.static_aura": {
+    "sounds": [
+      "ebwizardry:buff"
+    ]
+  },
+  "spell.static_aura.retaliate": {
+    "sounds": [
+      "ebwizardry:arc1",
+      "ebwizardry:arc2",
+      "ebwizardry:arc3"
+    ]
+  },
+  "entity.hammer.attack": {
+    "sounds": [
+      "ebwizardry:arc1",
+      "ebwizardry:arc2",
+      "ebwizardry:arc3"
+    ]
+  },
+  "spell.lightning_sigil": {
+    "sounds": [
+      "ebwizardry:conjure"
+    ]
+  },
+  "entity.lightning_sigil.trigger": {
+    "sounds": [
+      "ebwizardry:arc1",
+      "ebwizardry:arc2",
+      "ebwizardry:arc3"
+    ]
+  },
+  "entity.stormcloud.attack": {
+    "sounds": [
+      "ebwizardry:arc1",
+      "ebwizardry:arc2",
+      "ebwizardry:arc3"
+    ]
+  },
+  "entity.storm_elemental.wind": {
+    "sounds": [
+      "ebwizardry:wind"
+    ]
+  },
+  "entity.fire_sigil.trigger": {
+    "sounds": [
+      "ebwizardry:combust"
+    ]
+  },
+  "entity.frost_sigil.trigger": {
+    "sounds": [
+      "ebwizardry:freeze"
+    ]
+  },
+  "spell.summon_zombie": {
+    "sounds": [
+      "ebwizardry:summon1",
+      "ebwizardry:summon2"
+    ]
+  },
+  "spell.fire_breath.start": {
+    "sounds": [
+      "ebwizardry:flames_start"
+    ]
+  },
+  "spell.guardian_beam.start": {
+    "sounds": [
+      "ebwizardry:lightning_ray_start"
+    ]
+  },
+  "spell.fire_breath.end": {
+    "sounds": [
+      "ebwizardry:flames_end"
+    ]
+  },
+  "spell.guardian_beam.end": {
+    "sounds": [
+      "ebwizardry:lightning_ray_end"
+    ]
+  },
+  "spell.levitation.start": {
+    "sounds": [
+      "ebwizardry:aura_start"
+    ]
+  },
+  "spell.shield.start": {
+    "sounds": [
+      "ebwizardry:small_aura_start"
+    ]
+  },
+  "spell.shadow_ward.start": {
+    "sounds": [
+      "ebwizardry:dark_aura_start"
+    ]
+  },
+  "spell.glide.start": {
+    "sounds": [
+      "ebwizardry:aura_start"
+    ]
+  },
+  "spell.flight.start": {
+    "sounds": [
+      "ebwizardry:aura_start"
+    ]
+  },
+  "spell.levitation.end": {
+    "sounds": [
+      "ebwizardry:aura_end"
+    ]
+  },
+  "spell.shield.end": {
+    "sounds": [
+      "ebwizardry:small_aura_end"
+    ]
+  },
+  "spell.shadow_ward.end": {
+    "sounds": [
+      "ebwizardry:dark_aura_end"
+    ]
+  },
+  "spell.glide.end": {
+    "sounds": [
+      "ebwizardry:aura_end"
+    ]
+  },
+  "spell.flight.end": {
+    "sounds": [
+      "ebwizardry:aura_end"
+    ]
+  },
+  "spell.wall_of_frost.start": {
+    "sounds": [
+      "ebwizardry:frost_start"
+    ]
+  },
+  "spell.permafrost.start": {
+    "sounds": [
+      "ebwizardry:frost_start"
+    ]
+  },
+  "spell.speed_time.start": {
+    "sounds": [
+      "ebwizardry:aura_start"
+    ]
+  },
+  "spell.wall_of_frost.end": {
+    "sounds": [
+      "ebwizardry:frost_end"
+    ]
+  },
+  "spell.permafrost.end": {
+    "sounds": [
+      "ebwizardry:frost_end"
+    ]
+  },
+  "spell.speed_time.end": {
+    "sounds": [
+      "ebwizardry:aura_end"
+    ]
+  },
+  "spell.grapple.start": {
+    "sounds": [
+      "ebwizardry:aura_start"
+    ]
+  },
+  "spell.greater_telekinesis.start": {
+    "sounds": [
+      "ebwizardry:aura_start"
+    ]
+  },
+  "spell.grapple.end": {
+    "sounds": [
+      "ebwizardry:aura_end"
+    ]
+  },
+  "spell.greater_telekinesis.end": {
+    "sounds": [
+      "ebwizardry:aura_end"
+    ]
+  }
+}

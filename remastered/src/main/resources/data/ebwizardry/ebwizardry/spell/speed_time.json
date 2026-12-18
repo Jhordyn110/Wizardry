@@ -1,0 +1,12 @@
+{
+  "cost": 15,
+  "cooldown": 0,
+  "chargeup": 0,
+  "element": "sorcery",
+  "tier": 3,
+  "parameters": {
+    "effect_radius": 8,
+    "time_increment": 30,
+    "extra_ticks": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "cost": 20,
+  "cooldown": 50,
+  "chargeup": 0,
+  "element": "ice",
+  "tier": 1,
+  "parameters": {
+    "duration": 400
+  }
+}

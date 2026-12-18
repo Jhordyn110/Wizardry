@@ -1,0 +1,14 @@
+{
+  "cost": 100,
+  "cooldown": 150,
+  "chargeup": 20,
+  "element": "fire",
+  "tier": 3,
+  "range": 40,
+  "damage": 16,
+  "burn_duration": 15,
+  "parameters": {
+    "item_lifetime": 900,
+    "shot_count": 5
+  }
+}

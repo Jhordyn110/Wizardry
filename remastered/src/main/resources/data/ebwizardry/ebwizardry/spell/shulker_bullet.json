@@ -1,0 +1,8 @@
+{
+  "cost": 25,
+  "cooldown": 40,
+  "chargeup": 0,
+  "element": "necromancy",
+  "tier": 2,
+  "range": 10
+}

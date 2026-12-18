@@ -1,0 +1,10 @@
+{
+  "cost": 25,
+  "cooldown": 60,
+  "chargeup": 0,
+  "element": "healing",
+  "tier": 1,
+  "range": 8,
+  "effect_duration": 200,
+  "effect_strength": 0
+}

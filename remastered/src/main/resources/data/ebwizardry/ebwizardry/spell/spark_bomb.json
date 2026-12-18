@@ -1,0 +1,19 @@
+{
+  "cost": 15,
+  "tier": 1,
+  "chargeup": 0,
+  "cooldown": 25,
+  "element": "lightning",
+  "projectile": {
+    "lifetime": 120,
+    "gravity": true,
+    "burst": {
+      "kind": "spark",
+      "radius": 5,
+      "damage": 5,
+      "max_targets": 4
+    }
+  },
+  "range": 10,
+  "damage": 6
+}

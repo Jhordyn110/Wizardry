@@ -1,0 +1,11 @@
+{
+  "cost": 40,
+  "cooldown": 80,
+  "chargeup": 0,
+  "element": "necromancy",
+  "tier": 1,
+  "range": 8,
+  "parameters": {
+    "reversed_effects": 1
+  }
+}

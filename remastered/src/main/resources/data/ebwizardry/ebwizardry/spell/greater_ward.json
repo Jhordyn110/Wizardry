@@ -1,0 +1,14 @@
+{
+  "cost": 20,
+  "tier": 2,
+  "chargeup": 10,
+  "cooldown": 65,
+  "element": "healing",
+  "effects": [
+    {
+      "effect": "ebwizardry:ward",
+      "ticks": 600,
+      "amplifier": 1
+    }
+  ]
+}

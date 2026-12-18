@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "vwv",
+    "xyx",
+    "zzz"
+  ],
+  "key": {
+    "v": "minecraft:gold_nugget",
+    "w": "minecraft:purple_carpet",
+    "x": "#ebwizardry:crystals",
+    "y": "minecraft:lapis_block",
+    "z": "minecraft:stone"
+  },
+  "result": {
+    "id": "ebwizardry:arcane_workbench"
+  }
+}

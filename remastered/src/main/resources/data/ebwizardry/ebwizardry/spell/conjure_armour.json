@@ -1,0 +1,10 @@
+{
+  "cost": 45,
+  "cooldown": 50,
+  "chargeup": 10,
+  "element": "sorcery",
+  "tier": 2,
+  "parameters": {
+    "item_lifetime": 1800
+  }
+}

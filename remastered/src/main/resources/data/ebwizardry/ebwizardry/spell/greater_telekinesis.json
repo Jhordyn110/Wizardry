@@ -1,0 +1,13 @@
+{
+  "cost": 10,
+  "cooldown": 0,
+  "chargeup": 0,
+  "element": "sorcery",
+  "tier": 2,
+  "range": 8,
+  "damage": 4,
+  "parameters": {
+    "hold_range": 5,
+    "throw_velocity": 0.15
+  }
+}

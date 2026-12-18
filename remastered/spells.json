@@ -1,0 +1,4484 @@
+{
+  "agility": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "sorcery",
+    "type": "buff",
+    "cost": 20,
+    "chargeup": 0,
+    "cooldown": 40,
+    "base_properties": {
+      "speed_duration": 600,
+      "speed_strength": 1,
+      "jump_boost_duration": 600,
+      "jump_boost_strength": 1
+    }
+  },
+  "arc": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "novice",
+    "element": "lightning",
+    "type": "attack",
+    "cost": 5,
+    "chargeup": 0,
+    "cooldown": 15,
+    "base_properties": {
+      "damage": 3,
+      "range": 8
+    }
+  },
+  "arcane_jammer": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "healing",
+    "type": "alteration",
+    "cost": 30,
+    "chargeup": 5,
+    "cooldown": 50,
+    "base_properties": {
+      "range": 10,
+      "effect_duration": 300,
+      "effect_strength": 0
+    }
+  },
+  "arcane_lock": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "sorcery",
+    "type": "utility",
+    "cost": 50,
+    "chargeup": 0,
+    "cooldown": 100,
+    "base_properties": {
+      "range": 8
+    }
+  },
+  "arrow_rain": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "sorcery",
+    "type": "attack",
+    "cost": 75,
+    "chargeup": 20,
+    "cooldown": 300,
+    "base_properties": {
+      "range": 20,
+      "duration": 120,
+      "effect_radius": 2
+    }
+  },
+  "banish": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "necromancy",
+    "type": "attack",
+    "cost": 15,
+    "chargeup": 0,
+    "cooldown": 40,
+    "base_properties": {
+      "range": 10,
+      "minimum_teleport_distance": 8,
+      "maximum_teleport_distance": 16
+    }
+  },
+  "black_hole": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "sorcery",
+    "type": "construct",
+    "cost": 150,
+    "chargeup": 25,
+    "cooldown": 400,
+    "base_properties": {
+      "duration": 400,
+      "range": 10,
+      "effect_radius": 3
+    }
+  },
+  "blinding_flash": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "lightning",
+    "type": "alteration",
+    "cost": 20,
+    "chargeup": 0,
+    "cooldown": 60,
+    "base_properties": {
+      "effect_radius": 5,
+      "effect_duration": 300
+    }
+  },
+  "blink": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "sorcery",
+    "type": "utility",
+    "cost": 15,
+    "chargeup": 0,
+    "cooldown": 25,
+    "base_properties": {
+      "range": 25
+    }
+  },
+  "blizzard": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "ice",
+    "type": "construct",
+    "cost": 40,
+    "chargeup": 10,
+    "cooldown": 100,
+    "base_properties": {
+      "duration": 600,
+      "range": 20,
+      "effect_radius": 3
+    }
+  },
+  "boulder": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "earth",
+    "type": "attack",
+    "cost": 125,
+    "chargeup": 25,
+    "cooldown": 350,
+    "base_properties": {
+      "duration": 200,
+      "speed": 0.33,
+      "damage": 10,
+      "knockback_strength": 1
+    }
+  },
+  "bubble": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "earth",
+    "type": "attack",
+    "cost": 15,
+    "chargeup": 0,
+    "cooldown": 20,
+    "base_properties": {
+      "range": 10,
+      "duration": 200
+    }
+  },
+  "celestial_smite": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "healing",
+    "type": "attack",
+    "cost": 100,
+    "chargeup": 25,
+    "cooldown": 200,
+    "base_properties": {
+      "range": 40,
+      "effect_radius": 3,
+      "damage": 8,
+      "burn_duration": 10
+    }
+  },
+  "chain_lightning": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "lightning",
+    "type": "attack",
+    "cost": 25,
+    "chargeup": 5,
+    "cooldown": 50,
+    "base_properties": {
+      "primary_damage": 10,
+      "secondary_damage": 8,
+      "tertiary_damage": 6,
+      "range": 10,
+      "secondary_range": 5,
+      "tertiary_range": 5,
+      "secondary_max_targets": 5,
+      "tertiary_max_targets": 2
+    }
+  },
+  "charge": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "lightning",
+    "type": "attack",
+    "cost": 20,
+    "chargeup": 0,
+    "cooldown": 50,
+    "base_properties": {
+      "charge_speed": 2.0,
+      "duration": 10,
+      "damage": 8,
+      "knockback_strength": 1.0
+    }
+  },
+  "clairvoyance": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "sorcery",
+    "type": "utility",
+    "cost": 20,
+    "chargeup": 10,
+    "cooldown": 100,
+    "base_properties": {
+      "range": 256,
+      "duration": 1800
+    }
+  },
+  "cobwebs": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "earth",
+    "type": "attack",
+    "cost": 30,
+    "chargeup": 0,
+    "cooldown": 70,
+    "base_properties": {
+      "range": 12,
+      "effect_radius": 1.23,
+      "duration": 400
+    }
+  },
+  "combustion_rune": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "fire",
+    "type": "construct",
+    "cost": 30,
+    "chargeup": 0,
+    "cooldown": 50,
+    "base_properties": {
+      "range": 10,
+      "blast_radius": 2
+    }
+  },
+  "conjure_armour": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "sorcery",
+    "type": "defence",
+    "cost": 45,
+    "chargeup": 10,
+    "cooldown": 50,
+    "base_properties": {
+      "item_lifetime": 1800
+    }
+  },
+  "conjure_block": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "novice",
+    "element": "sorcery",
+    "type": "utility",
+    "cost": 10,
+    "chargeup": 0,
+    "cooldown": 10,
+    "base_properties": {
+      "range": 10,
+      "block_lifetime": 900
+    }
+  },
+  "conjure_bow": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "sorcery",
+    "type": "utility",
+    "cost": 40,
+    "chargeup": 0,
+    "cooldown": 50,
+    "base_properties": {
+      "item_lifetime": 1200
+    }
+  },
+  "conjure_pickaxe": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "sorcery",
+    "type": "utility",
+    "cost": 25,
+    "chargeup": 0,
+    "cooldown": 50,
+    "base_properties": {
+      "item_lifetime": 1200
+    }
+  },
+  "conjure_sword": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "sorcery",
+    "type": "utility",
+    "cost": 25,
+    "chargeup": 0,
+    "cooldown": 50,
+    "base_properties": {
+      "item_lifetime": 1200
+    }
+  },
+  "containment": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "sorcery",
+    "type": "alteration",
+    "cost": 40,
+    "chargeup": 5,
+    "cooldown": 60,
+    "base_properties": {
+      "range": 10,
+      "effect_duration": 400,
+      "effect_strength": 2
+    }
+  },
+  "cure_effects": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "healing",
+    "type": "defence",
+    "cost": 25,
+    "chargeup": 10,
+    "cooldown": 40,
+    "base_properties": {}
+  },
+  "curse_of_enfeeblement": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "necromancy",
+    "type": "alteration",
+    "cost": 60,
+    "chargeup": 20,
+    "cooldown": 150,
+    "base_properties": {
+      "range": 10,
+      "effect_strength": 0
+    }
+  },
+  "curse_of_soulbinding": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "necromancy",
+    "type": "alteration",
+    "cost": 35,
+    "chargeup": 10,
+    "cooldown": 100,
+    "base_properties": {
+      "range": 10
+    }
+  },
+  "curse_of_undeath": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "necromancy",
+    "type": "alteration",
+    "cost": 40,
+    "chargeup": 10,
+    "cooldown": 100,
+    "base_properties": {
+      "range": 10,
+      "effect_strength": 0
+    }
+  },
+  "darkness_orb": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "necromancy",
+    "type": "projectile",
+    "cost": 20,
+    "chargeup": 0,
+    "cooldown": 20,
+    "base_properties": {
+      "range": 30,
+      "damage": 8,
+      "effect_duration": 150,
+      "effect_strength": 1
+    }
+  },
+  "darkvision": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "earth",
+    "type": "buff",
+    "cost": 20,
+    "chargeup": 0,
+    "cooldown": 40,
+    "base_properties": {
+      "night_vision_duration": 900,
+      "night_vision_strength": 0
+    }
+  },
+  "dart": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "novice",
+    "element": "earth",
+    "type": "projectile",
+    "cost": 5,
+    "chargeup": 0,
+    "cooldown": 10,
+    "base_properties": {
+      "range": 15,
+      "damage": 4,
+      "effect_duration": 200,
+      "effect_strength": 1
+    }
+  },
+  "decay": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "necromancy",
+    "type": "attack",
+    "cost": 50,
+    "chargeup": 10,
+    "cooldown": 200,
+    "base_properties": {
+      "range": 12,
+      "duration": 400,
+      "effect_duration": 400,
+      "decay_patches_spawned": 5
+    }
+  },
+  "decoy": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "sorcery",
+    "type": "utility",
+    "cost": 40,
+    "chargeup": 10,
+    "cooldown": 200,
+    "base_properties": {
+      "decoy_lifetime": 600,
+      "mob_trick_chance": 0.5
+    }
+  },
+  "detonate": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "fire",
+    "type": "attack",
+    "cost": 45,
+    "chargeup": 0,
+    "cooldown": 50,
+    "base_properties": {
+      "range": 16,
+      "max_damage": 12,
+      "blast_radius": 3
+    }
+  },
+  "diamondflesh": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "healing",
+    "type": "defence",
+    "cost": 100,
+    "chargeup": 25,
+    "cooldown": 300,
+    "base_properties": {
+      "diamondflesh_duration": 600,
+      "diamondflesh_strength": 0
+    }
+  },
+  "disintegration": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "fire",
+    "type": "attack",
+    "cost": 35,
+    "chargeup": 0,
+    "cooldown": 40,
+    "base_properties": {
+      "range": 10,
+      "damage": 8,
+      "burn_duration": 10,
+      "ember_lifetime": 300,
+      "ember_count": 12
+    }
+  },
+  "divination": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "sorcery",
+    "type": "utility",
+    "cost": 35,
+    "chargeup": 0,
+    "cooldown": 80,
+    "base_properties": {
+      "range": 8
+    }
+  },
+  "dragon_fireball": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "necromancy",
+    "type": "attack",
+    "cost": 30,
+    "chargeup": 0,
+    "cooldown": 40,
+    "base_properties": {
+      "acceleration": 0.1
+    }
+  },
+  "earthquake": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "earth",
+    "type": "attack",
+    "cost": 75,
+    "chargeup": 25,
+    "cooldown": 250,
+    "base_properties": {
+      "effect_radius": 8,
+      "spread_speed": 0.4
+    }
+  },
+  "empowering_presence": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "healing",
+    "type": "buff",
+    "cost": 30,
+    "chargeup": 20,
+    "cooldown": 60,
+    "base_properties": {
+      "effect_radius": 5,
+      "effect_duration": 900,
+      "effect_strength": 0,
+      "potency_per_level": 0.15
+    }
+  },
+  "enrage": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "necromancy",
+    "type": "alteration",
+    "cost": 20,
+    "chargeup": 0,
+    "cooldown": 100,
+    "base_properties": {
+      "effect_radius": 8
+    }
+  },
+  "entrapment": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "necromancy",
+    "type": "attack",
+    "cost": 35,
+    "chargeup": 10,
+    "cooldown": 75,
+    "base_properties": {
+      "range": 10,
+      "effect_duration": 200,
+      "damage_interval": 30
+    }
+  },
+  "evade": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "novice",
+    "element": "healing",
+    "type": "utility",
+    "cost": 5,
+    "chargeup": 0,
+    "cooldown": 5,
+    "base_properties": {
+      "evade_velocity": 1
+    }
+  },
+  "fangs": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "earth",
+    "type": "attack",
+    "cost": 40,
+    "chargeup": 5,
+    "cooldown": 60,
+    "base_properties": {
+      "range": 10
+    }
+  },
+  "fire_breath": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "fire",
+    "type": "attack",
+    "cost": 15,
+    "chargeup": 15,
+    "cooldown": 70,
+    "base_properties": {
+      "range": 10,
+      "damage": 6,
+      "burn_duration": 10
+    }
+  },
+  "fire_resistance": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "fire",
+    "type": "defence",
+    "cost": 20,
+    "chargeup": 15,
+    "cooldown": 80,
+    "base_properties": {
+      "fire_resistance_duration": 600,
+      "fire_resistance_strength": 0
+    }
+  },
+  "fire_sigil": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "fire",
+    "type": "construct",
+    "cost": 10,
+    "chargeup": 0,
+    "cooldown": 20,
+    "base_properties": {
+      "range": 10,
+      "effect_radius": 1,
+      "damage": 6,
+      "burn_duration": 10
+    }
+  },
+  "fireball": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "fire",
+    "type": "projectile",
+    "cost": 10,
+    "chargeup": 0,
+    "cooldown": 15,
+    "base_properties": {
+      "range": 20,
+      "damage": 5,
+      "burn_duration": 5
+    }
+  },
+  "firebolt": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "fire",
+    "type": "projectile",
+    "cost": 10,
+    "chargeup": 0,
+    "cooldown": 10,
+    "base_properties": {
+      "range": 15,
+      "damage": 5,
+      "burn_duration": 5
+    }
+  },
+  "firebomb": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "fire",
+    "type": "projectile",
+    "cost": 15,
+    "chargeup": 0,
+    "cooldown": 25,
+    "base_properties": {
+      "range": 10,
+      "direct_damage": 5,
+      "splash_damage": 3,
+      "blast_radius": 3,
+      "burn_duration": 7
+    }
+  },
+  "fireskin": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "fire",
+    "type": "defence",
+    "cost": 40,
+    "chargeup": 0,
+    "cooldown": 250,
+    "base_properties": {
+      "fireskin_duration": 600,
+      "fireskin_strength": 0,
+      "burn_duration": 5
+    }
+  },
+  "firestorm": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "fire",
+    "type": "attack",
+    "cost": 80,
+    "chargeup": 20,
+    "cooldown": 250,
+    "base_properties": {
+      "effect_radius": 6,
+      "burn_duration": 15
+    }
+  },
+  "flame_ray": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "fire",
+    "type": "attack",
+    "cost": 5,
+    "chargeup": 0,
+    "cooldown": 0,
+    "base_properties": {
+      "range": 10,
+      "damage": 3,
+      "burn_duration": 10
+    }
+  },
+  "flamecatcher": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "fire",
+    "type": "utility",
+    "cost": 100,
+    "chargeup": 20,
+    "cooldown": 150,
+    "base_properties": {
+      "item_lifetime": 900,
+      "range": 40,
+      "shot_count": 5,
+      "damage": 16,
+      "burn_duration": 15
+    }
+  },
+  "flaming_axe": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "fire",
+    "type": "utility",
+    "cost": 45,
+    "chargeup": 10,
+    "cooldown": 50,
+    "base_properties": {
+      "item_lifetime": 1200,
+      "damage": 8,
+      "burn_duration": 8
+    }
+  },
+  "flaming_weapon": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "fire",
+    "type": "utility",
+    "cost": 35,
+    "chargeup": 0,
+    "cooldown": 70,
+    "base_properties": {
+      "effect_duration": 900
+    }
+  },
+  "flight": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "earth",
+    "type": "utility",
+    "cost": 10,
+    "chargeup": 0,
+    "cooldown": 0,
+    "base_properties": {
+      "speed": 0.5,
+      "acceleration": 0.05
+    }
+  },
+  "font_of_mana": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "healing",
+    "type": "utility",
+    "cost": 100,
+    "chargeup": 15,
+    "cooldown": 250,
+    "base_properties": {
+      "effect_radius": 5,
+      "effect_duration": 600,
+      "effect_strength": 0
+    }
+  },
+  "font_of_vitality": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "healing",
+    "type": "defence",
+    "cost": 75,
+    "chargeup": 20,
+    "cooldown": 300,
+    "base_properties": {
+      "absorption_duration": 1200,
+      "absorption_strength": 1,
+      "regeneration_duration": 300,
+      "regeneration_strength": 1
+    }
+  },
+  "force_arrow": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "sorcery",
+    "type": "projectile",
+    "cost": 15,
+    "chargeup": 0,
+    "cooldown": 20,
+    "base_properties": {
+      "range": 20,
+      "damage": 7
+    }
+  },
+  "force_orb": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "sorcery",
+    "type": "projectile",
+    "cost": 20,
+    "chargeup": 0,
+    "cooldown": 20,
+    "base_properties": {
+      "range": 10,
+      "damage": 4,
+      "blast_radius": 4
+    }
+  },
+  "forcefield": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "healing",
+    "type": "defence",
+    "cost": 45,
+    "chargeup": 15,
+    "cooldown": 200,
+    "base_properties": {
+      "duration": 600,
+      "effect_radius": 3
+    }
+  },
+  "forest_of_thorns": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "earth",
+    "type": "construct",
+    "cost": 100,
+    "chargeup": 20,
+    "cooldown": 250,
+    "base_properties": {
+      "effect_radius": 3,
+      "duration": 600,
+      "damage": 1
+    }
+  },
+  "forests_curse": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "earth",
+    "type": "attack",
+    "cost": 75,
+    "chargeup": 15,
+    "cooldown": 200,
+    "base_properties": {
+      "effect_radius": 5,
+      "damage": 4,
+      "effect_duration": 140,
+      "effect_strength": 2
+    }
+  },
+  "freeze": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "novice",
+    "element": "ice",
+    "type": "attack",
+    "cost": 5,
+    "chargeup": 0,
+    "cooldown": 10,
+    "base_properties": {
+      "range": 10,
+      "damage": 3,
+      "effect_duration": 200,
+      "effect_strength": 1
+    }
+  },
+  "freezing_weapon": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "ice",
+    "type": "utility",
+    "cost": 35,
+    "chargeup": 0,
+    "cooldown": 70,
+    "base_properties": {
+      "effect_duration": 900
+    }
+  },
+  "frost_axe": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "ice",
+    "type": "utility",
+    "cost": 45,
+    "chargeup": 10,
+    "cooldown": 50,
+    "base_properties": {
+      "item_lifetime": 1200,
+      "damage": 8
+    }
+  },
+  "frost_barrier": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "ice",
+    "type": "defence",
+    "cost": 20,
+    "chargeup": 0,
+    "cooldown": 50,
+    "base_properties": {
+      "duration": 400
+    }
+  },
+  "frost_ray": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "ice",
+    "type": "attack",
+    "cost": 5,
+    "chargeup": 0,
+    "cooldown": 0,
+    "base_properties": {
+      "range": 10,
+      "damage": 3,
+      "effect_duration": 200,
+      "effect_strength": 0
+    }
+  },
+  "frost_sigil": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "ice",
+    "type": "construct",
+    "cost": 10,
+    "chargeup": 0,
+    "cooldown": 20,
+    "base_properties": {
+      "range": 10,
+      "effect_radius": 1,
+      "damage": 8,
+      "effect_duration": 200,
+      "effect_strength": 1
+    }
+  },
+  "frost_step": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "ice",
+    "type": "utility",
+    "cost": 50,
+    "chargeup": 0,
+    "cooldown": 250,
+    "base_properties": {
+      "frost_step_duration": 600,
+      "frost_step_strength": 0
+    }
+  },
+  "glide": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "earth",
+    "type": "utility",
+    "cost": 5,
+    "chargeup": 0,
+    "cooldown": 0,
+    "base_properties": {
+      "speed": 0.4,
+      "fall_speed": 0.1,
+      "acceleration": 0.1
+    }
+  },
+  "grapple": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "earth",
+    "type": "utility",
+    "cost": 5,
+    "chargeup": 0,
+    "cooldown": 0,
+    "base_properties": {
+      "range": 20,
+      "extension_speed": 3.5,
+      "reel_speed": 1
+    }
+  },
+  "greater_fireball": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "fire",
+    "type": "projectile",
+    "cost": 20,
+    "chargeup": 5,
+    "cooldown": 30,
+    "base_properties": {
+      "range": 20,
+      "damage": 6,
+      "explosion_power": 1
+    }
+  },
+  "greater_heal": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "healing",
+    "type": "defence",
+    "cost": 15,
+    "chargeup": 10,
+    "cooldown": 40,
+    "base_properties": {
+      "health": 8
+    }
+  },
+  "greater_telekinesis": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "sorcery",
+    "type": "utility",
+    "cost": 10,
+    "chargeup": 0,
+    "cooldown": 0,
+    "base_properties": {
+      "range": 8,
+      "hold_range": 5,
+      "throw_velocity": 0.15,
+      "damage": 4
+    }
+  },
+  "greater_ward": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "healing",
+    "type": "buff",
+    "cost": 20,
+    "chargeup": 10,
+    "cooldown": 65,
+    "base_properties": {
+      "ward_duration": 600,
+      "ward_strength": 1
+    }
+  },
+  "group_heal": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "healing",
+    "type": "defence",
+    "cost": 35,
+    "chargeup": 10,
+    "cooldown": 150,
+    "base_properties": {
+      "effect_radius": 5,
+      "health": 6
+    }
+  },
+  "growth_aura": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "earth",
+    "type": "utility",
+    "cost": 20,
+    "chargeup": 0,
+    "cooldown": 50,
+    "base_properties": {
+      "effect_radius": 2
+    }
+  },
+  "guardian_beam": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "sorcery",
+    "type": "attack",
+    "cost": 10,
+    "chargeup": 0,
+    "cooldown": 50,
+    "base_properties": {
+      "range": 12,
+      "damage": 5,
+      "air_depletion": 70
+    }
+  },
+  "hailstorm": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "ice",
+    "type": "attack",
+    "cost": 75,
+    "chargeup": 20,
+    "cooldown": 300,
+    "base_properties": {
+      "range": 20,
+      "duration": 120,
+      "effect_radius": 2
+    }
+  },
+  "heal": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "novice",
+    "element": "healing",
+    "type": "defence",
+    "cost": 5,
+    "chargeup": 0,
+    "cooldown": 20,
+    "base_properties": {
+      "health": 4
+    }
+  },
+  "heal_ally": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "healing",
+    "type": "defence",
+    "cost": 10,
+    "chargeup": 0,
+    "cooldown": 20,
+    "base_properties": {
+      "range": 10,
+      "health": 5
+    }
+  },
+  "healing_aura": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "healing",
+    "type": "construct",
+    "cost": 35,
+    "chargeup": 15,
+    "cooldown": 150,
+    "base_properties": {
+      "duration": 600,
+      "effect_radius": 2.5,
+      "damage": 1,
+      "health": 1
+    }
+  },
+  "homing_spark": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "lightning",
+    "type": "projectile",
+    "cost": 10,
+    "chargeup": 0,
+    "cooldown": 20,
+    "base_properties": {
+      "range": 25,
+      "damage": 6,
+      "seeking_strength": 5
+    }
+  },
+  "ice_age": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "ice",
+    "type": "attack",
+    "cost": 70,
+    "chargeup": 20,
+    "cooldown": 250,
+    "base_properties": {
+      "effect_radius": 7,
+      "freeze_duration": 1200,
+      "effect_duration": 400,
+      "effect_strength": 1
+    }
+  },
+  "ice_charge": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "ice",
+    "type": "projectile",
+    "cost": 20,
+    "chargeup": 0,
+    "cooldown": 30,
+    "base_properties": {
+      "range": 15,
+      "damage": 4,
+      "effect_radius": 3,
+      "direct_effect_duration": 120,
+      "direct_effect_strength": 1,
+      "splash_effect_duration": 100,
+      "splash_effect_strength": 0,
+      "ice_shards": 10
+    }
+  },
+  "ice_lance": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "ice",
+    "type": "projectile",
+    "cost": 20,
+    "chargeup": 5,
+    "cooldown": 20,
+    "base_properties": {
+      "range": 15,
+      "damage": 10,
+      "effect_duration": 300,
+      "effect_strength": 0
+    }
+  },
+  "ice_shard": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "ice",
+    "type": "projectile",
+    "cost": 10,
+    "chargeup": 0,
+    "cooldown": 10,
+    "base_properties": {
+      "range": 15,
+      "damage": 6,
+      "effect_duration": 200,
+      "effect_strength": 0
+    }
+  },
+  "ice_shroud": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "ice",
+    "type": "defence",
+    "cost": 40,
+    "chargeup": 0,
+    "cooldown": 250,
+    "base_properties": {
+      "ice_shroud_duration": 600,
+      "ice_shroud_strength": 0,
+      "effect_duration": 100,
+      "effect_strength": 0
+    }
+  },
+  "ice_spikes": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "ice",
+    "type": "attack",
+    "cost": 30,
+    "chargeup": 0,
+    "cooldown": 75,
+    "base_properties": {
+      "range": 20,
+      "effect_radius": 2.5,
+      "ice_spike_count": 18,
+      "damage": 5,
+      "effect_duration": 100,
+      "effect_strength": 0
+    }
+  },
+  "ice_statue": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "ice",
+    "type": "attack",
+    "cost": 15,
+    "chargeup": 0,
+    "cooldown": 40,
+    "base_properties": {
+      "range": 10,
+      "effect_duration": 400
+    }
+  },
+  "iceball": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "ice",
+    "type": "projectile",
+    "cost": 10,
+    "chargeup": 0,
+    "cooldown": 15,
+    "base_properties": {
+      "range": 20,
+      "damage": 5,
+      "effect_duration": 100,
+      "effect_strength": 0
+    }
+  },
+  "ignite": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "novice",
+    "element": "fire",
+    "type": "attack",
+    "cost": 5,
+    "chargeup": 0,
+    "cooldown": 10,
+    "base_properties": {
+      "range": 10,
+      "burn_duration": 10
+    }
+  },
+  "imbue_weapon": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "sorcery",
+    "type": "utility",
+    "cost": 20,
+    "chargeup": 0,
+    "cooldown": 50,
+    "base_properties": {
+      "effect_duration": 900
+    }
+  },
+  "intimidate": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "necromancy",
+    "type": "alteration",
+    "cost": 20,
+    "chargeup": 0,
+    "cooldown": 100,
+    "base_properties": {
+      "effect_radius": 8,
+      "effect_duration": 600,
+      "effect_strength": 0
+    }
+  },
+  "invigorating_presence": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "healing",
+    "type": "buff",
+    "cost": 30,
+    "chargeup": 0,
+    "cooldown": 60,
+    "base_properties": {
+      "effect_radius": 5,
+      "effect_duration": 900,
+      "effect_strength": 1
+    }
+  },
+  "invisibility": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "sorcery",
+    "type": "buff",
+    "cost": 35,
+    "chargeup": 15,
+    "cooldown": 200,
+    "base_properties": {
+      "invisibility_duration": 600,
+      "invisibility_strength": 0
+    }
+  },
+  "invoke_weather": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "lightning",
+    "type": "utility",
+    "cost": 30,
+    "chargeup": 15,
+    "cooldown": 100,
+    "base_properties": {
+      "thunderstorm_chance": 0.2
+    }
+  },
+  "ironflesh": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "healing",
+    "type": "defence",
+    "cost": 30,
+    "chargeup": 15,
+    "cooldown": 100,
+    "base_properties": {
+      "ironflesh_duration": 600,
+      "ironflesh_strength": 0
+    }
+  },
+  "leap": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "novice",
+    "element": "earth",
+    "type": "utility",
+    "cost": 10,
+    "chargeup": 0,
+    "cooldown": 20,
+    "base_properties": {
+      "horizontal_speed": 0.3,
+      "vertical_speed": 0.65
+    }
+  },
+  "levitation": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "sorcery",
+    "type": "utility",
+    "cost": 10,
+    "chargeup": 0,
+    "cooldown": 0,
+    "base_properties": {
+      "speed": 0.3,
+      "acceleration": 0.1
+    }
+  },
+  "life_drain": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "necromancy",
+    "type": "attack",
+    "cost": 10,
+    "chargeup": 0,
+    "cooldown": 0,
+    "base_properties": {
+      "range": 10,
+      "damage": 2,
+      "heal_factor": 0.35
+    }
+  },
+  "light": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "novice",
+    "element": "sorcery",
+    "type": "utility",
+    "cost": 5,
+    "chargeup": 0,
+    "cooldown": 15,
+    "base_properties": {
+      "range": 4,
+      "duration": 600
+    }
+  },
+  "lightning_arrow": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "lightning",
+    "type": "projectile",
+    "cost": 15,
+    "chargeup": 0,
+    "cooldown": 20,
+    "base_properties": {
+      "range": 25,
+      "damage": 7
+    }
+  },
+  "lightning_bolt": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "lightning",
+    "type": "attack",
+    "cost": 40,
+    "chargeup": 10,
+    "cooldown": 80,
+    "base_properties": {
+      "range": 40,
+      "damage": 5
+    }
+  },
+  "lightning_disc": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "lightning",
+    "type": "projectile",
+    "cost": 25,
+    "chargeup": 5,
+    "cooldown": 60,
+    "base_properties": {
+      "range": 30,
+      "damage": 12,
+      "seeking_strength": 5
+    }
+  },
+  "lightning_hammer": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "lightning",
+    "type": "attack",
+    "cost": 100,
+    "chargeup": 25,
+    "cooldown": 300,
+    "base_properties": {
+      "range": 40,
+      "duration": 600,
+      "effect_radius": 10,
+      "secondary_max_targets": 8,
+      "attack_interval": 40,
+      "direct_damage": 10,
+      "splash_damage": 6
+    }
+  },
+  "lightning_pulse": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "lightning",
+    "type": "attack",
+    "cost": 25,
+    "chargeup": 0,
+    "cooldown": 75,
+    "base_properties": {
+      "effect_radius": 3,
+      "damage": 8,
+      "repulsion_velocity": 0.8
+    }
+  },
+  "lightning_ray": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "lightning",
+    "type": "attack",
+    "cost": 5,
+    "chargeup": 0,
+    "cooldown": 0,
+    "base_properties": {
+      "range": 10,
+      "damage": 3
+    }
+  },
+  "lightning_sigil": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "lightning",
+    "type": "construct",
+    "cost": 10,
+    "chargeup": 0,
+    "cooldown": 20,
+    "base_properties": {
+      "range": 10,
+      "effect_radius": 1,
+      "direct_damage": 6,
+      "secondary_range": 1,
+      "secondary_max_targets": 3,
+      "splash_damage": 4
+    }
+  },
+  "lightning_web": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "lightning",
+    "type": "attack",
+    "cost": 15,
+    "chargeup": 15,
+    "cooldown": 70,
+    "base_properties": {
+      "primary_damage": 5,
+      "secondary_damage": 4,
+      "tertiary_damage": 3,
+      "range": 10,
+      "secondary_range": 5,
+      "tertiary_range": 5,
+      "secondary_max_targets": 5,
+      "tertiary_max_targets": 2
+    }
+  },
+  "magic_missile": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "novice",
+    "element": "magic",
+    "type": "projectile",
+    "cost": 5,
+    "chargeup": 0,
+    "cooldown": 5,
+    "base_properties": {
+      "damage": 3,
+      "range": 18
+    }
+  },
+  "mark_sacrifice": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "healing",
+    "type": "alteration",
+    "cost": 25,
+    "chargeup": 0,
+    "cooldown": 60,
+    "base_properties": {
+      "range": 8,
+      "effect_duration": 200,
+      "effect_strength": 0
+    }
+  },
+  "metamorphosis": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "necromancy",
+    "type": "utility",
+    "cost": 15,
+    "chargeup": 0,
+    "cooldown": 30,
+    "base_properties": {
+      "range": 10
+    }
+  },
+  "meteor": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "fire",
+    "type": "attack",
+    "cost": 100,
+    "chargeup": 20,
+    "cooldown": 200,
+    "base_properties": {
+      "range": 40,
+      "blast_strength": 2
+    }
+  },
+  "mind_control": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "necromancy",
+    "type": "attack",
+    "cost": 40,
+    "chargeup": 10,
+    "cooldown": 150,
+    "base_properties": {
+      "range": 8,
+      "effect_duration": 600
+    }
+  },
+  "mind_trick": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "novice",
+    "element": "necromancy",
+    "type": "attack",
+    "cost": 10,
+    "chargeup": 0,
+    "cooldown": 40,
+    "base_properties": {
+      "range": 8,
+      "effect_duration": 300
+    }
+  },
+  "mine": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "novice",
+    "element": "earth",
+    "type": "utility",
+    "cost": 5,
+    "chargeup": 0,
+    "cooldown": 5,
+    "base_properties": {
+      "range": 8
+    }
+  },
+  "mirage": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "sorcery",
+    "type": "alteration",
+    "cost": 40,
+    "chargeup": 10,
+    "cooldown": 200,
+    "base_properties": {
+      "mirage_duration": 400,
+      "mirage_strength": 0
+    }
+  },
+  "muffle": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "novice",
+    "element": "sorcery",
+    "type": "buff",
+    "cost": 5,
+    "chargeup": 0,
+    "cooldown": 25,
+    "base_properties": {
+      "muffle_duration": 600,
+      "muffle_strength": 0
+    }
+  },
+  "none": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "novice",
+    "element": "magic",
+    "type": "utility",
+    "cost": 0,
+    "chargeup": 0,
+    "cooldown": 0,
+    "base_properties": {}
+  },
+  "oakflesh": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "healing",
+    "type": "defence",
+    "cost": 20,
+    "chargeup": 0,
+    "cooldown": 50,
+    "base_properties": {
+      "oakflesh_duration": 600,
+      "oakflesh_strength": 0
+    }
+  },
+  "paralysis": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "lightning",
+    "type": "alteration",
+    "cost": 20,
+    "chargeup": 10,
+    "cooldown": 60,
+    "base_properties": {
+      "range": 10,
+      "damage": 4,
+      "effect_duration": 100,
+      "critical_health": 4,
+      "player_effect_duration_multiplier": 0.5
+    }
+  },
+  "permafrost": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "ice",
+    "type": "alteration",
+    "cost": 10,
+    "chargeup": 10,
+    "cooldown": 40,
+    "base_properties": {
+      "range": 10,
+      "duration": 600,
+      "damage": 3,
+      "effect_duration": 100,
+      "effect_strength": 0
+    }
+  },
+  "petrify": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "sorcery",
+    "type": "attack",
+    "cost": 40,
+    "chargeup": 20,
+    "cooldown": 100,
+    "base_properties": {
+      "range": 10,
+      "minimum_effect_duration": 900
+    }
+  },
+  "phase_step": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "sorcery",
+    "type": "utility",
+    "cost": 35,
+    "chargeup": 0,
+    "cooldown": 40,
+    "base_properties": {
+      "range": 8,
+      "wall_thickness": 1
+    }
+  },
+  "plague_of_darkness": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "necromancy",
+    "type": "attack",
+    "cost": 75,
+    "chargeup": 15,
+    "cooldown": 200,
+    "base_properties": {
+      "effect_radius": 5,
+      "damage": 8,
+      "effect_duration": 140,
+      "effect_strength": 2
+    }
+  },
+  "pocket_furnace": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "fire",
+    "type": "utility",
+    "cost": 30,
+    "chargeup": 0,
+    "cooldown": 40,
+    "base_properties": {
+      "items_smelted": 5
+    }
+  },
+  "pocket_workbench": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "sorcery",
+    "type": "utility",
+    "cost": 30,
+    "chargeup": 0,
+    "cooldown": 40,
+    "base_properties": {}
+  },
+  "poison": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "earth",
+    "type": "attack",
+    "cost": 10,
+    "chargeup": 0,
+    "cooldown": 20,
+    "base_properties": {
+      "range": 10,
+      "damage": 1,
+      "effect_duration": 200,
+      "effect_strength": 1
+    }
+  },
+  "poison_bomb": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "earth",
+    "type": "projectile",
+    "cost": 15,
+    "chargeup": 0,
+    "cooldown": 25,
+    "base_properties": {
+      "range": 10,
+      "direct_damage": 5,
+      "splash_damage": 3,
+      "effect_radius": 3,
+      "direct_effect_duration": 120,
+      "direct_effect_strength": 1,
+      "splash_effect_duration": 100,
+      "splash_effect_strength": 1
+    }
+  },
+  "possession": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "necromancy",
+    "type": "alteration",
+    "cost": 100,
+    "chargeup": 15,
+    "cooldown": 300,
+    "base_properties": {
+      "range": 8,
+      "effect_duration": 600,
+      "critical_health": 1
+    }
+  },
+  "radiant_totem": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "healing",
+    "type": "construct",
+    "cost": 40,
+    "chargeup": 15,
+    "cooldown": 175,
+    "base_properties": {
+      "range": 8,
+      "duration": 600,
+      "effect_radius": 6,
+      "max_targets": 1,
+      "health": 1,
+      "damage": 1
+    }
+  },
+  "ray_of_purification": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "healing",
+    "type": "attack",
+    "cost": 10,
+    "chargeup": 10,
+    "cooldown": 40,
+    "base_properties": {
+      "range": 10,
+      "damage": 2,
+      "effect_duration": 60,
+      "undead_damage_multiplier": 2
+    }
+  },
+  "remove_curse": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "healing",
+    "type": "defence",
+    "cost": 50,
+    "chargeup": 20,
+    "cooldown": 80,
+    "base_properties": {}
+  },
+  "replenish_hunger": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "healing",
+    "type": "buff",
+    "cost": 10,
+    "chargeup": 0,
+    "cooldown": 30,
+    "base_properties": {
+      "hunger_points": 6,
+      "saturation_modifier": 0.1
+    }
+  },
+  "resurrection": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "healing",
+    "type": "alteration",
+    "cost": 150,
+    "chargeup": 25,
+    "cooldown": 400,
+    "base_properties": {
+      "effect_radius": 8,
+      "wait_time": 200
+    }
+  },
+  "reversal": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "necromancy",
+    "type": "alteration",
+    "cost": 40,
+    "chargeup": 0,
+    "cooldown": 80,
+    "base_properties": {
+      "range": 8,
+      "reversed_effects": 1
+    }
+  },
+  "ring_of_fire": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "fire",
+    "type": "construct",
+    "cost": 30,
+    "chargeup": 10,
+    "cooldown": 100,
+    "base_properties": {
+      "duration": 600,
+      "effect_radius": 2.5,
+      "damage": 1,
+      "burn_duration": 10
+    }
+  },
+  "satiety": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "healing",
+    "type": "buff",
+    "cost": 40,
+    "chargeup": 15,
+    "cooldown": 50,
+    "base_properties": {
+      "hunger_points": 16,
+      "saturation_modifier": 0.1
+    }
+  },
+  "shadow_ward": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "necromancy",
+    "type": "defence",
+    "cost": 10,
+    "chargeup": 0,
+    "cooldown": 0,
+    "base_properties": {
+      "reflected_fraction": 0.5
+    }
+  },
+  "shield": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "healing",
+    "type": "defence",
+    "cost": 5,
+    "chargeup": 0,
+    "cooldown": 0,
+    "base_properties": {
+      "effect_strength": 0
+    }
+  },
+  "shockwave": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "sorcery",
+    "type": "attack",
+    "cost": 65,
+    "chargeup": 20,
+    "cooldown": 150,
+    "base_properties": {
+      "effect_radius": 5,
+      "damage": 8,
+      "max_repulsion_velocity": 3
+    }
+  },
+  "shulker_bullet": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "necromancy",
+    "type": "projectile",
+    "cost": 25,
+    "chargeup": 0,
+    "cooldown": 40,
+    "base_properties": {
+      "range": 10
+    }
+  },
+  "silverfish_swarm": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "earth",
+    "type": "minion",
+    "cost": 80,
+    "chargeup": 20,
+    "cooldown": 300,
+    "base_properties": {
+      "minion_lifetime": 600,
+      "minion_count": 20,
+      "summon_radius": 3
+    }
+  },
+  "sixth_sense": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "earth",
+    "type": "buff",
+    "cost": 20,
+    "chargeup": 0,
+    "cooldown": 100,
+    "base_properties": {
+      "effect_duration": 400,
+      "effect_radius": 20
+    }
+  },
+  "slime": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "earth",
+    "type": "attack",
+    "cost": 20,
+    "chargeup": 0,
+    "cooldown": 50,
+    "base_properties": {
+      "range": 8,
+      "duration": 200
+    }
+  },
+  "slow_time": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "sorcery",
+    "type": "alteration",
+    "cost": 100,
+    "chargeup": 15,
+    "cooldown": 200,
+    "base_properties": {
+      "slow_time_duration": 300,
+      "slow_time_strength": 0,
+      "effect_radius": 8
+    }
+  },
+  "smoke_bomb": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "novice",
+    "element": "fire",
+    "type": "projectile",
+    "cost": 10,
+    "chargeup": 0,
+    "cooldown": 20,
+    "base_properties": {
+      "range": 10,
+      "blast_radius": 3,
+      "effect_duration": 120
+    }
+  },
+  "snare": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "novice",
+    "element": "earth",
+    "type": "attack",
+    "cost": 10,
+    "chargeup": 0,
+    "cooldown": 10,
+    "base_properties": {
+      "range": 10,
+      "damage": 6,
+      "effect_duration": 100,
+      "effect_strength": 2
+    }
+  },
+  "snowball": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "novice",
+    "element": "ice",
+    "type": "projectile",
+    "cost": 1,
+    "chargeup": 0,
+    "cooldown": 1,
+    "base_properties": {
+      "range": 15
+    }
+  },
+  "spark_bomb": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "lightning",
+    "type": "projectile",
+    "cost": 15,
+    "chargeup": 0,
+    "cooldown": 25,
+    "base_properties": {
+      "range": 10,
+      "direct_damage": 6,
+      "effect_radius": 5,
+      "secondary_max_targets": 4,
+      "splash_damage": 5
+    }
+  },
+  "spectral_pathway": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "sorcery",
+    "type": "utility",
+    "cost": 40,
+    "chargeup": 15,
+    "cooldown": 300,
+    "base_properties": {
+      "length": 25,
+      "duration": 1200
+    }
+  },
+  "speed_time": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "sorcery",
+    "type": "utility",
+    "cost": 15,
+    "chargeup": 0,
+    "cooldown": 0,
+    "base_properties": {
+      "effect_radius": 8,
+      "time_increment": 30,
+      "extra_ticks": 1
+    }
+  },
+  "spider_swarm": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "earth",
+    "type": "minion",
+    "cost": 45,
+    "chargeup": 10,
+    "cooldown": 200,
+    "base_properties": {
+      "minion_lifetime": 600,
+      "minion_count": 5,
+      "summon_radius": 3
+    }
+  },
+  "static_aura": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "lightning",
+    "type": "defence",
+    "cost": 40,
+    "chargeup": 0,
+    "cooldown": 250,
+    "base_properties": {
+      "static_aura_duration": 600,
+      "static_aura_strength": 0,
+      "damage": 4
+    }
+  },
+  "stormcloud": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "lightning",
+    "type": "construct",
+    "cost": 60,
+    "chargeup": 10,
+    "cooldown": 150,
+    "base_properties": {
+      "duration": 600,
+      "range": 10,
+      "damage": 8,
+      "effect_radius": 3
+    }
+  },
+  "summon_blaze": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "fire",
+    "type": "minion",
+    "cost": 40,
+    "chargeup": 10,
+    "cooldown": 200,
+    "base_properties": {
+      "minion_lifetime": 600,
+      "minion_count": 1,
+      "summon_radius": 2
+    }
+  },
+  "summon_ice_giant": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "ice",
+    "type": "minion",
+    "cost": 100,
+    "chargeup": 20,
+    "cooldown": 400,
+    "base_properties": {
+      "minion_lifetime": 600,
+      "minion_count": 1,
+      "summon_radius": 2
+    }
+  },
+  "summon_ice_wraith": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "ice",
+    "type": "minion",
+    "cost": 40,
+    "chargeup": 10,
+    "cooldown": 200,
+    "base_properties": {
+      "minion_lifetime": 600,
+      "minion_count": 1,
+      "summon_radius": 2
+    }
+  },
+  "summon_iron_golem": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "sorcery",
+    "type": "minion",
+    "cost": 175,
+    "chargeup": 20,
+    "cooldown": 400,
+    "base_properties": {
+      "minion_lifetime": 600,
+      "minion_count": 1,
+      "summon_radius": 2
+    }
+  },
+  "summon_lightning_wraith": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "lightning",
+    "type": "minion",
+    "cost": 40,
+    "chargeup": 10,
+    "cooldown": 200,
+    "base_properties": {
+      "minion_lifetime": 600,
+      "minion_count": 1,
+      "summon_radius": 2
+    }
+  },
+  "summon_phoenix": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "fire",
+    "type": "minion",
+    "cost": 150,
+    "chargeup": 20,
+    "cooldown": 400,
+    "base_properties": {
+      "minion_lifetime": 600,
+      "minion_count": 1,
+      "summon_radius": 2
+    }
+  },
+  "summon_shadow_wraith": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "necromancy",
+    "type": "minion",
+    "cost": 100,
+    "chargeup": 20,
+    "cooldown": 400,
+    "base_properties": {
+      "minion_lifetime": 600,
+      "minion_count": 1,
+      "summon_radius": 2
+    }
+  },
+  "summon_skeleton": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "necromancy",
+    "type": "minion",
+    "cost": 15,
+    "chargeup": 0,
+    "cooldown": 50,
+    "base_properties": {
+      "minion_lifetime": 600,
+      "minion_count": 1,
+      "summon_radius": 2
+    }
+  },
+  "summon_skeleton_legion": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "necromancy",
+    "type": "minion",
+    "cost": 100,
+    "chargeup": 20,
+    "cooldown": 400,
+    "base_properties": {
+      "minion_lifetime": 1200,
+      "minion_count": 6,
+      "summon_radius": 3
+    }
+  },
+  "summon_snow_golem": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "ice",
+    "type": "minion",
+    "cost": 15,
+    "chargeup": 0,
+    "cooldown": 20,
+    "base_properties": {
+      "summon_radius": 2
+    }
+  },
+  "summon_spirit_horse": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "earth",
+    "type": "minion",
+    "cost": 50,
+    "chargeup": 10,
+    "cooldown": 150,
+    "base_properties": {
+      "summon_radius": 2
+    }
+  },
+  "summon_spirit_wolf": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "earth",
+    "type": "minion",
+    "cost": 25,
+    "chargeup": 0,
+    "cooldown": 100,
+    "base_properties": {
+      "summon_radius": 2
+    }
+  },
+  "summon_storm_elemental": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "lightning",
+    "type": "minion",
+    "cost": 100,
+    "chargeup": 20,
+    "cooldown": 400,
+    "base_properties": {
+      "minion_lifetime": 600,
+      "minion_count": 1,
+      "summon_radius": 2
+    }
+  },
+  "summon_wither_skeleton": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "necromancy",
+    "type": "minion",
+    "cost": 35,
+    "chargeup": 10,
+    "cooldown": 150,
+    "base_properties": {
+      "minion_lifetime": 600,
+      "minion_count": 1,
+      "summon_radius": 2
+    }
+  },
+  "summon_zombie": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "novice",
+    "element": "necromancy",
+    "type": "minion",
+    "cost": 10,
+    "chargeup": 0,
+    "cooldown": 40,
+    "base_properties": {
+      "minion_lifetime": 600,
+      "minion_count": 1,
+      "summon_radius": 2
+    }
+  },
+  "telekinesis": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "novice",
+    "element": "sorcery",
+    "type": "utility",
+    "cost": 5,
+    "chargeup": 0,
+    "cooldown": 5,
+    "base_properties": {
+      "range": 8
+    }
+  },
+  "thunderbolt": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "novice",
+    "element": "lightning",
+    "type": "projectile",
+    "cost": 10,
+    "chargeup": 0,
+    "cooldown": 15,
+    "base_properties": {
+      "range": 12,
+      "damage": 3,
+      "knockback_strength": 0.2
+    }
+  },
+  "thunderstorm": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "lightning",
+    "type": "attack",
+    "cost": 100,
+    "chargeup": 20,
+    "cooldown": 250,
+    "base_properties": {
+      "effect_radius": 10,
+      "lightning_bolts": 10,
+      "secondary_range": 10,
+      "secondary_max_targets": 12,
+      "secondary_damage": 10,
+      "tertiary_range": 10,
+      "tertiary_max_targets": 3,
+      "tertiary_damage": 8
+    }
+  },
+  "tornado": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "earth",
+    "type": "attack",
+    "cost": 35,
+    "chargeup": 10,
+    "cooldown": 80,
+    "base_properties": {
+      "duration": 200,
+      "speed": 0.33,
+      "effect_radius": 4,
+      "damage": 1,
+      "upward_acceleration": 0.2
+    }
+  },
+  "transience": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "healing",
+    "type": "buff",
+    "cost": 50,
+    "chargeup": 15,
+    "cooldown": 100,
+    "base_properties": {
+      "effect_duration": 400
+    }
+  },
+  "transportation": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "sorcery",
+    "type": "utility",
+    "cost": 100,
+    "chargeup": 20,
+    "cooldown": 100,
+    "base_properties": {
+      "teleport_countdown": 75
+    }
+  },
+  "vanishing_box": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "sorcery",
+    "type": "utility",
+    "cost": 45,
+    "chargeup": 10,
+    "cooldown": 70,
+    "base_properties": {}
+  },
+  "vex_swarm": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "sorcery",
+    "type": "minion",
+    "cost": 50,
+    "chargeup": 10,
+    "cooldown": 200,
+    "base_properties": {
+      "minion_lifetime": 600,
+      "minion_count": 5,
+      "summon_radius": 3
+    }
+  },
+  "wall_of_frost": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "ice",
+    "type": "utility",
+    "cost": 15,
+    "chargeup": 15,
+    "cooldown": 70,
+    "base_properties": {
+      "duration": 600,
+      "range": 10
+    }
+  },
+  "ward": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "novice",
+    "element": "healing",
+    "type": "buff",
+    "cost": 5,
+    "chargeup": 0,
+    "cooldown": 30,
+    "base_properties": {
+      "ward_duration": 600,
+      "ward_strength": 0
+    }
+  },
+  "water_breathing": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "earth",
+    "type": "buff",
+    "cost": 30,
+    "chargeup": 15,
+    "cooldown": 250,
+    "base_properties": {
+      "water_breathing_duration": 1200,
+      "water_breathing_strength": 0
+    }
+  },
+  "whirlwind": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "earth",
+    "type": "defence",
+    "cost": 10,
+    "chargeup": 0,
+    "cooldown": 15,
+    "base_properties": {
+      "range": 10,
+      "repulsion_velocity": 1.5
+    }
+  },
+  "wither": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "apprentice",
+    "element": "necromancy",
+    "type": "attack",
+    "cost": 10,
+    "chargeup": 0,
+    "cooldown": 20,
+    "base_properties": {
+      "range": 10,
+      "damage": 1,
+      "effect_duration": 200,
+      "effect_strength": 1
+    }
+  },
+  "wither_skull": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "necromancy",
+    "type": "attack",
+    "cost": 20,
+    "chargeup": 5,
+    "cooldown": 30,
+    "base_properties": {
+      "acceleration": 0.1
+    }
+  },
+  "withering_totem": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "advanced",
+    "element": "necromancy",
+    "type": "construct",
+    "cost": 50,
+    "chargeup": 20,
+    "cooldown": 200,
+    "base_properties": {
+      "range": 8,
+      "duration": 600,
+      "effect_radius": 6,
+      "max_targets": 1,
+      "damage": 1,
+      "max_explosion_damage": 10,
+      "effect_duration": 120,
+      "effect_strength": 0
+    }
+  },
+  "zombie_apocalypse": {
+    "enabled": {
+      "book": true,
+      "scroll": true,
+      "wands": true,
+      "npcs": true,
+      "dispensers": true,
+      "commands": true,
+      "treasure": true,
+      "trades": true,
+      "looting": true
+    },
+    "tier": "master",
+    "element": "necromancy",
+    "type": "construct",
+    "cost": 150,
+    "chargeup": 25,
+    "cooldown": 300,
+    "base_properties": {
+      "duration": 500,
+      "minion_lifetime": 600,
+      "minion_spawn_interval": 20
+    }
+  }
+}

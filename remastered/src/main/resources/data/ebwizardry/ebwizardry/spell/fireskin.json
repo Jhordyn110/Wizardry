@@ -1,0 +1,12 @@
+{
+  "cost": 40,
+  "cooldown": 250,
+  "chargeup": 0,
+  "element": "fire",
+  "tier": 2,
+  "burn_duration": 5,
+  "parameters": {
+    "fireskin_duration": 600,
+    "fireskin_strength": 0
+  }
+}

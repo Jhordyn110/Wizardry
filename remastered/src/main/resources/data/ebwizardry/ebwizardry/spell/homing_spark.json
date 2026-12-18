@@ -1,0 +1,13 @@
+{
+  "cost": 10,
+  "cooldown": 20,
+  "chargeup": 0,
+  "element": "lightning",
+  "tier": 1,
+  "range": 25,
+  "damage": 6,
+  "projectile": {
+    "lifetime": 50,
+    "seeking_strength": 5
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "cost": 100,
+  "cooldown": 300,
+  "chargeup": 15,
+  "element": "necromancy",
+  "tier": 3,
+  "range": 8,
+  "effect_duration": 600,
+  "parameters": {
+    "critical_health": 1
+  }
+}

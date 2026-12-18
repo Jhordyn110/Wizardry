@@ -1,0 +1,12 @@
+{
+  "cost": 150,
+  "cooldown": 300,
+  "chargeup": 25,
+  "element": "necromancy",
+  "tier": 3,
+  "parameters": {
+    "duration": 500,
+    "minion_lifetime": 600,
+    "minion_spawn_interval": 20
+  }
+}

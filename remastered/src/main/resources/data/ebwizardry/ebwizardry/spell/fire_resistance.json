@@ -1,0 +1,14 @@
+{
+  "cost": 20,
+  "tier": 2,
+  "chargeup": 15,
+  "cooldown": 80,
+  "effects": [
+    {
+      "effect": "minecraft:fire_resistance",
+      "ticks": 600,
+      "amplifier": 0
+    }
+  ],
+  "element": "fire"
+}

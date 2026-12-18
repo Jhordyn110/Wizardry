@@ -1,0 +1,22 @@
+{
+  "cost": 15,
+  "tier": 1,
+  "chargeup": 0,
+  "cooldown": 25,
+  "element": "earth",
+  "projectile": {
+    "lifetime": 120,
+    "gravity": true,
+    "burst": {
+      "kind": "poison",
+      "radius": 3,
+      "damage": 3,
+      "duration": 100,
+      "strength": 1
+    },
+    "strength": 1
+  },
+  "range": 10,
+  "damage": 5,
+  "effect_duration": 120
+}

@@ -1,0 +1,13 @@
+#Allow wand users to change global weather in the Overworld.
+allowWeatherChanges = true
+#Maximum living summons per owner within 32 blocks along each axis. Zero disables summoning.
+# Default: 8
+# Range: 0 ~ 64
+nearbySummonLimit = 8
+evilWizardsDropSpellBooks = true
+magesUseMana = false
+# Default: 5
+# Range: 0 ~ 2500
+mageManaPerSecond = 5
+naturalEnemySpawns = true
+mageBreakObstacles = false

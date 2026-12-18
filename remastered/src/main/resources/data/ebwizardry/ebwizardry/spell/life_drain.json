@@ -1,0 +1,10 @@
+{
+  "cost": 10,
+  "cooldown": 0,
+  "chargeup": 0,
+  "element": "necromancy",
+  "tier": 1,
+  "range": 10,
+  "damage": 2,
+  "heal_factor": 0.35
+}

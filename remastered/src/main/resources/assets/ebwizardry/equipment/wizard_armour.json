@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "ebwizardry:wizard_armour"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "ebwizardry:wizard_armour"
+      }
+    ]
+  }
+}

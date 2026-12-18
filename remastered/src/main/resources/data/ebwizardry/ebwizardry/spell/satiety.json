@@ -1,0 +1,11 @@
+{
+  "cost": 40,
+  "tier": 2,
+  "chargeup": 15,
+  "cooldown": 50,
+  "element": "healing",
+  "utility": {
+    "hunger_points": 16,
+    "saturation_modifier": 0.1
+  }
+}

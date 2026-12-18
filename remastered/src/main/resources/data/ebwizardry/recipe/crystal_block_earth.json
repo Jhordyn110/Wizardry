@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "zzz",
+    "zzz",
+    "zzz"
+  ],
+  "key": {
+    "z": "ebwizardry:earth_crystal"
+  },
+  "result": {
+    "id": "ebwizardry:crystal_block_earth"
+  }
+}

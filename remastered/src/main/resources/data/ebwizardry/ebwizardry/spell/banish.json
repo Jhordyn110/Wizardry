@@ -1,0 +1,12 @@
+{
+  "cost": 15,
+  "cooldown": 40,
+  "chargeup": 0,
+  "element": "necromancy",
+  "tier": 1,
+  "range": 10,
+  "parameters": {
+    "minimum_teleport_distance": 8,
+    "maximum_teleport_distance": 16
+  }
+}

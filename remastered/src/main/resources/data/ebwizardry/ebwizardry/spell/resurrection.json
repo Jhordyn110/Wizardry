@@ -1,0 +1,11 @@
+{
+  "cost": 150,
+  "cooldown": 400,
+  "chargeup": 25,
+  "element": "healing",
+  "tier": 3,
+  "parameters": {
+    "effect_radius": 8,
+    "wait_time": 200
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "cost": 20,
+  "cooldown": 30,
+  "chargeup": 5,
+  "element": "fire",
+  "tier": 2,
+  "range": 20,
+  "damage": 6,
+  "parameters": {
+    "explosion_power": 1
+  }
+}

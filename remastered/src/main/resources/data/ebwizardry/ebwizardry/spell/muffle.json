@@ -1,0 +1,11 @@
+{
+  "cost": 5,
+  "cooldown": 25,
+  "chargeup": 0,
+  "element": "sorcery",
+  "tier": 0,
+  "parameters": {
+    "muffle_duration": 600,
+    "muffle_strength": 0
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "cost": 20,
+  "cooldown": 100,
+  "chargeup": 10,
+  "element": "sorcery",
+  "tier": 1,
+  "parameters": {
+    "range": 256,
+    "duration": 1800
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "cost": 5,
+  "cooldown": 10,
+  "chargeup": 0,
+  "element": "ice",
+  "tier": 0,
+  "range": 10,
+  "damage": 3,
+  "effect_duration": 200,
+  "effect_strength": 1
+}
